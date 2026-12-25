@@ -1,0 +1,168 @@
+{
+  "id": "900000142",
+  "repo": "Mercedes-Benz-W142",
+  "pack": "W142",
+  "series": 142,
+  "brand": "MB",
+  "mark": "W142",
+  "title": "Mercedes-Benz W142",
+  "note": "Mercedes-Benz W142 covers 2 configurations with in-game availability spanning 1937–1942. Individual variants retain their own years, power, speed, weight and capacity.",
+  "description": "Mercedes-Benz W142 covers 2 configurations with in-game availability spanning 1937–1942. Individual variants retain their own years, power, speed, weight and capacity.",
+  "tags": [
+    "2",
+    "4"
+  ],
+  "gears": 4,
+  "rpm": 20,
+  "cylinders": 6,
+  "vehicles": {
+    "w142_320": {
+      "name": "Mercedes-Benz 320 (W142)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.53382 0.92400 2.39400",
+        "$LIGHT_FORWARD -0.53382 0.92400 2.39400",
+        "$LIGHT_BACKWARD 0.58962 0.59000 -2.51500",
+        "$LIGHT_BACKWARD -0.58962 0.59000 -2.51500",
+        "$NAME_STR \"Mercedes-Benz 320 (W142)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 126",
+        "$MOVEMENT_POWER_KW 57",
+        "$MOVEMENT_EMPTY_WEIGHT 1.850",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1937 1942",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 126,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        18.86,
+        48.748,
+        84.958,
+        126
+      ],
+      "source": {
+        "main": "a3498d47d3efb979a82fc01c",
+        "lod1": "0fd99863e635555aa67b3a59"
+      }
+    },
+    "w142_320_ambulance": {
+      "name": "Mercedes-Benz 320 (W142) - Ambulance",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.53382 0.92400 2.53400",
+        "$LIGHT_FORWARD -0.53382 0.92400 2.53400",
+        "$LIGHT_BACKWARD 0.58962 0.59000 -2.65500",
+        "$LIGHT_BACKWARD -0.58962 0.59000 -2.65500",
+        "$SIREN_POINT 0.00000 2.17100 0.03700",
+        "$NAME_STR \"Mercedes-Benz 320 (W142) - Ambulance\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 90",
+        "$MOVEMENT_POWER_KW 57",
+        "$MOVEMENT_EMPTY_WEIGHT 1.950",
+        "$RESOURCE_CAPACITY 2",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1937 1939",
+        "$COUNTRY 39003",
+        "$SKILL_AMBULANCE 1",
+        "$FAMILY 900000142/w142_320"
+      ],
+      "count": 1,
+      "speed": 90,
+      "siren": true,
+      "paint": [
+        6
+      ],
+      "gears": [
+        13.472,
+        34.82,
+        60.684,
+        90
+      ],
+      "source": {
+        "main": "a4c3e7de5941d30b1b370601",
+        "lod1": "4d8226f9098b29ae02ca7fb4"
+      }
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "284c48",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "1": {
+      "rgb": "e4dcc7",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "2": {
+      "rgb": "8c2527",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "3": {
+      "rgb": "314764",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "4": {
+      "rgb": "9d9d94",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "5": {
+      "rgb": "313236",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "6": {
+      "rgb": "f1e3be",
+      "service": 2,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    }
+  }
+}
