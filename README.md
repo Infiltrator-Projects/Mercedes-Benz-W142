@@ -14,8 +14,8 @@ The separate frame also appealed to specialist coachbuilders. The two vehicles i
 
 ## Installation
 
-1. [Download 900000142.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W142/raw/refs/heads/main/production/900000142.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000142.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-W142/raw/refs/heads/main/production/900000142.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000142/workshopconfig.ini`.
 
 ## Vehicles
